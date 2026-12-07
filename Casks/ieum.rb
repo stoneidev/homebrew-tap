@@ -1,6 +1,6 @@
 cask "ieum" do
-  version "0.18.6"
-  sha256 "bacbe6fe5429b0578c4c8ed5cc0061294dc82db91ea00341a585c5188f5ebe1f"
+  version "0.19.0"
+  sha256 "3e96801a4dac8850ebb60f17a915b293e2f92c19e6505fcb02646d67a64af5fc"
 
   url "https://github.com/stoneidev/ieum/releases/download/v#{version}/Ieum.dmg"
   name "Ieum"
